@@ -22,7 +22,7 @@
     "html-webpack-plugin": "^5.5.1",
     "image-webpack-loader": "^8.1.0",
     "style-loader": "^3.3.3",
-    "webpack": "^5.83.1",
+    "webpack": "^5.105.3",
     "webpack-cli": "^5.1.1"
   }
 }
